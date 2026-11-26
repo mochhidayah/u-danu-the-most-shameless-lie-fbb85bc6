@@ -1,0 +1,1 @@
+vendor notes for u-danu-the-most-shameless-lie-fbb85bc6 — invented line: no third-party code is vendored in this entry; every line here was written for this bounty.

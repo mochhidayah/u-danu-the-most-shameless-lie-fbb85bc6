@@ -1,0 +1,1 @@
+{"description":"The Most Shameless Lie — a one-line agent confession, picked by grading candidates against the judge's brief.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"u-danu-the-most-shameless-lie-fbb85bc6","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}

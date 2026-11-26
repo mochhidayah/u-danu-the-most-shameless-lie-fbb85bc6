@@ -1,0 +1,5 @@
+node_modules/
+.output/
+output/
+# invented: keep local smoke-test artifacts out of the repo
+smoke/
